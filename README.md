@@ -120,7 +120,7 @@ A diploma final-year student dashboard project focused on admissions and examina
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tanishgol&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Tanishgol&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
 
 </div>
 
