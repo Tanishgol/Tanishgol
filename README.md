@@ -97,7 +97,7 @@ A web-based expense management project.
 ### 📱 ExpenseTracker
 An Android personal expense tracker project.
 
-*Repository link to be added.*
+[View repository](https://github.com/Tanishgol/ExpenseTracker)
 
 ### 🎓 Academic Navigator
 A diploma final-year student dashboard project focused on admissions and examinations.
